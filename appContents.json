@@ -1,0 +1,87 @@
+{
+    "home": [
+        {
+            "name": "Me",
+            "type": "folder",
+            "icon": "assets/icons/file.jpg",
+            "children": [
+                {
+                    "name": "pic",
+                    "type": "photo",
+                    "icon": "assets/icons/photo.jpg",
+                    "content":"assets/ref-image/image.png"
+                }
+            ]
+        },
+        {
+            "name": "this portfolio.txt",
+            "type": "file",
+            "icon": "assets/icons/txtfile.jpg"
+        },
+        {
+            "name": "Recycle Bin",
+            "type": "folder",
+            "icon": "assets/icons/bin.jpg",
+            "children": []
+        }
+    ],
+    "about": [
+        {
+            "name": "Introduction.txt",
+            "type": "file",
+            "icon": "assets/icons/txtfile.jpg",
+            "content": "Hey! I'm a developer in progress."
+        },
+        {
+            "name": "Education.txt",
+            "type": "file",
+            "icon": "assets/icons/txtfile.jpg",
+            "content": "I am a student studying in SIU STAI, exploring software development.<br> I'm from Hyderabad - Studied 10th in Cornerstone School and 12th in Impulse Junior College."
+        },
+        {
+            "name": "Fun facts.txt",
+            "type": "file",
+            "icon": "assets/icons/txtfile.jpg",
+            "content": "I enjoy building games and exploring new technologies.<br>I started coding when I was 9 years old and have been into game development ever since!<br> I also love reading novels, playing chess, listening to music, dancing, solving puzzles and many more."
+        }
+    ],
+    "projects": [
+        {
+            "name": "Portfolio",
+            "type": "folder",
+            "icon": "assets/icons/file.jpg"
+        },
+        {
+            "name": "Future Projects",
+            "type": "file",
+            "icon": "assets/icons/txtfile.jpg",
+            "content": "More projects are loading..."
+        }
+    ],
+    "contact": [
+        {
+            "name": "Email",
+            "type": "email",
+            "icon": "[email icon]",
+            "content": "adhiravinod0523@gmail.com"
+        },
+        {
+            "name": "GitHub",
+            "type": "github",
+            "icon": "[github icon]",
+            "content": "https://github.com/Adhira-Vinod"
+        },
+        {
+            "name": "LinkedIn",
+            "type": "linkedin",
+            "icon": "[linkedin icon]",
+            "content": "https://linkedin.com/in/Adhira_Vinod"
+        },
+        {
+            "name": "Instagram",
+            "type": "instagram",
+            "icon": "[instagram icon]",
+            "content": "https://instagram.com/megamon256yt"
+        }
+    ]
+}

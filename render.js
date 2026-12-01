@@ -1,77 +1,106 @@
-const appContents = {
-    home:[
-        {
-            name:"Me",
-            type:"folder",
-            icon:"assets/icons/file.jpg",
-            children:[]
-        },{
-            name:"this portfolio.txt",
-            type:"file",
-            icon:"assets/icons/txtfile.jpg"
-        },{
-            name:"Recycle Bin",
-            type:"app",
-            icon:"assets/icons/bin.jpg",
-            children:[]
-        }
-    ],
+let appContents={}
 
-    about:[
-        {
-            name: "Introduction.txt",
-            type: "file",
-            icon:"assets/icons/txtfile.jpg",
-            content: "Hey! I'm a developer in progress."  
-        },{
-            name:"Education.txt",
-            type:"file",
-            icon:"assets/icons/txtfile.jpg",
-            content:"I am a student studying in SIU STAI ,exploring software development.<br> I'm from Hyderabad-Studied 10th in Cornerstone School and 12th in Impulse Junior College. "
-        },{
-            name:"Fun facts.txt",
-            type:"file",
-            icon:"assets/icons/txtfile.jpg",
-            content:"I enjoy building games and exploring new technologies.<br>I started coding when I was 9 years old and have been into game development ever since!<br> I also love reading novels,playing chess,listening to music,dancing, solving puzzles and manyy more."
-        }
-    ],
+fetch("appContents.json")
+.then(reponse=>reponse.json())
+.then(data=> {appContents = data})
+.catch(error => console.error("Could not load app contents:", error))
 
-    projects:[
-        {
-            name:"Portfolio",
-            type:"folder",
-            icon:"assets/icons/file.jpg"
-        },{
-            name:"Future Projects",
-            type:"file",
-            icon:"assets/icons/txtfile.jpg",
-            content:"More projects are loading..."
-        }
-    ],
+const folderHistory = {
+    home: [],
+    about: [],
+    projects: [],
+    contact: []
+}
 
-    contact:[
-        {
-            name:"Email",
-            type:"email",
-            icon:"[email icon]",
-            content:"adhiravinod0523@gmail.com"
-        },{
-            name:"GitHub",
-            type:"github",
-            icon:"[github icon]",
-            content:"https://github.com/Adhira-Vinod"
-        },{
-            name:"LinkedIn",
-            type:"linkedin",
-            icon:"[linkedin icon]",
-            content:"https://linkedin.com/in/Adhira_Vinod"
-        },{
-            name:"Instagram",
-            type:"instagram",
-            icon:"[instagram icon]",
-            content:"https://instagram.com/megamon256yt"
-        }
-    ]
+function renderItems(apps,appCode,appPage){
+    const infoTab = document.querySelector(`.infoTab-${appCode}`)
+
+    infoTab.innerHTML=""
+
+    apps.forEach(app =>{
+
+        const itemElement =document.createElement("div")
+        itemElement.classList.add("file-item")
+
+        itemElement.innerHTML =`
+        <img src="${app.icon}" width="48px">
+        <p id="innerApp-name" class="text-wrap">${app.name}</p>
+        `
+        infoTab.append(itemElement)
+
+        itemElement.addEventListener("dblclick", () => {
+
+            if (app.type === "folder") {
+                openFolder(app,appCode,appPage);
+            }
+
+            else if (app.type === "file") {
+                openFile(app);
+            }
+
+        })
+    })
+}
+
+function openFolder(folder,appPage,appCode){
+    folderHistory[appPage].push(folder)
+    renderItems(folder.children,appCode,appPage)
+    updateAddress(appPage)
+}
+
+function updateAddress(appPage){
+const history = folderHistory[appPage]
+
+    const path = ["User", "desktop", appPage]
+
+    history.forEach(folder => {
+        path.push(folder.name)
+    })
+
+    const address = document.querySelector(
+        `#${appPage}Page .address`
+    )
+
+    address.textContent = path.join("/")
+}
+
+function goBack(appPage) {
+
+    const history = folderHistory[appPage]
+
+    if (history.length === 0) return
+
+    history.pop()
+
+    const currentItems = history.length === 0 ? appContents[appPage] : history[history.length - 1].children
+        
+    renderItems(currentItems, appPage)
+
+    updateAddress(appPage)
+}
+
+function openFile(file) {
+
+    const viewer = document.createElement("div")
+
+    viewer.classList.add("file-viewer")
+
+    viewer.innerHTML = `
+        <div class="viewer-header">
+            <span>${file.name}</span>
+            <button class="viewer-close">X</button>
+        </div>
+
+        <div class="viewer-content">
+            ${file.content || "This file is empty."}
+        </div>
+    `
+
+    document.body.appendChild(viewer);
+
+    viewer.querySelector(".viewer-close").addEventListener("click", () => {
+        viewer.remove()
+    })
 }
 function renderApp(appPage, appName, appCode) {
     const selectApp = document.querySelector(`#${appPage}Page`)
@@ -92,21 +121,22 @@ function renderApp(appPage, appName, appCode) {
         <div class="container-${appCode}">
             <div class="navBar"> 
                 <img src="assets/icons/${appPage}.jpg" height="64px" width="64px">
-                <p id="numberOfIcon-${appCode}"></p>
+                <div id="numberOfIcon-${appCode}"></div>
             </div>
             <div class="infoTab-${appCode}"></div>
         </div>`
 
 
     const taskbar = document.querySelector(`#${appPage}Button`)
-    taskbar.innerHTML = `<div><p><img src="assets/icons/${appPage}.jpg" height="30px" width="30px">${appName}</p></div>`
+    taskbar.innerHTML = `<div class="taskBar-app"><p><img src="assets/icons/${appPage}.jpg" height="30px" width="30px">${appName}</p></div>`
     if (taskbar.style.display = "none") {
         taskbar.style.display = "flex"
     }
 }
 
 function appWorking(appCode, appName, appPage) {
-    renderApp(appPage, appName, appCode);
+    renderApp(appPage, appName, appCode)
+    renderItems(appContents[appPage], appCode,appPage)
 
     const appWindow = document.getElementById(`${appPage}Page`)
     const taskbar = document.querySelector(`#${appPage}Button`)
@@ -176,8 +206,8 @@ function appWorking(appCode, appName, appPage) {
     document.addEventListener("mouseup", () => {
         isDragging = false;
     });
-    const items = infoTab.querySelectorAll("img");
-    countDisplay.innerHTML = `${items.length} items.<br> Doubleclick to open`;
+    const items = infoTab.querySelectorAll(".file-item");
+    countDisplay.innerHTML = `${items.length} items.Doubleclick to open`;
 
 
 }
