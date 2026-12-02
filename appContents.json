@@ -16,7 +16,8 @@
         {
             "name": "this portfolio.txt",
             "type": "file",
-            "icon": "assets/icons/txtfile.jpg"
+            "icon": "assets/icons/txtfile.jpg",
+            "content":"This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress"
         },
         {
             "name": "Recycle Bin",
@@ -61,26 +62,26 @@
     "contact": [
         {
             "name": "Email",
-            "type": "email",
-            "icon": "[email icon]",
+            "type": "file",
+            "icon": "assets/icons/email.jpg",
             "content": "adhiravinod0523@gmail.com"
         },
         {
             "name": "GitHub",
-            "type": "github",
-            "icon": "[github icon]",
+            "type": "file",
+            "icon": "assets/icons/Github.jpg",
             "content": "https://github.com/Adhira-Vinod"
         },
         {
             "name": "LinkedIn",
-            "type": "linkedin",
-            "icon": "[linkedin icon]",
+            "type": "file",
+            "icon": "assets/icons/linkedin.jpg",
             "content": "https://linkedin.com/in/Adhira_Vinod"
         },
         {
             "name": "Instagram",
-            "type": "instagram",
-            "icon": "[instagram icon]",
+            "type": "file",
+            "icon": "assets/icons/instagram.jpg",
             "content": "https://instagram.com/megamon256yt"
         }
     ]

@@ -135,10 +135,34 @@ body {
   top: 15%;
   z-index: 10;
 }
+
+.file-viewer {
+    position: absolute;
+    top: 25%;
+    left: 30%;
+    width: 40%;
+    min-height: 450px;
+    background: #e5e5e5;
+    border: 2px solid black;
+    z-index: 999;
+}
+
+.viewer-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #c0c0c0;
+}
+
+.viewer-content {
+    padding: 20px;
+    font-size: 14px;
+}
 #homePage.fsH,
 #aboutPage.fsA,
 #contactPage.fsC,
-#projectsPage.fsP {
+#projectsPage.fsP,
+.fsf {
   width: 99vw;
   height: 99vh;
   top: 0;
@@ -148,7 +172,8 @@ body {
 .buttonBar-a,
 .buttonBar-h,
 .buttonBar-c,
-.buttonBar-p {
+.buttonBar-p,
+.buttonBar-file {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -164,7 +189,8 @@ body {
 .buttonBar-a:active,
 .buttonBar-h:active,
 .buttonBar-c:active,
-.buttonBar-p:active {
+.buttonBar-p:active,
+.buttonBar-file {
   cursor: grabbing;
 }
 
@@ -201,7 +227,8 @@ body {
 .container-h,
 .container-a,
 .container-c,
-.container-p {
+.container-p
+{
   display: flex;
   align-items: stretch;
   height: 100vh;
@@ -229,6 +256,9 @@ body {
   gap: 2rem;
   background-color: #e5e5e5;
   font-size: 9px;
+  flex-wrap: wrap;
+  align-content: start;
+
 }
 
 .closeBtn {
@@ -351,26 +381,6 @@ body {
 }
 
 
-.file-viewer {
-    position: fixed;
-    top: 25%;
-    left: 30%;
-    width: 40%;
-    min-height: 200px;
-    background: #e5e5e5;
-    border: 2px solid black;
-    z-index: 999;
-}
 
-.viewer-header {
-    display: flex;
-    justify-content: space-between;
-    padding: 10px;
-    background: #c0c0c0;
-}
 
-.viewer-content {
-    padding: 20px;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-}
+
