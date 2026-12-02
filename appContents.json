@@ -1,90 +1,116 @@
 {
-    "home": [
+  "home": [
+    {
+      "name": "Me",
+      "type": "folder",
+      "icon": "assets/icons/file.jpg",
+      "children": [
         {
-            "name": "Me",
-            "type": "folder",
-            "icon": "assets/icons/file.jpg",
-            "children": [
+          "name": "pic",
+          "type": "photo",
+          "icon": "assets/icons/photo.jpg",
+          "content": "assets/ref-image/image.png"
+        }
+      ]
+    },
+    {
+      "name": "this portfolio.txt",
+      "type": "file",
+      "icon": "assets/icons/txtfile.jpg",
+      "content": "<div> <p>Hey! You found my portfolio.</p> <h2>About this user</h2> <p>I'm a first-year B.Tech CSE student who enjoys coding, experimenting with web development, and building things just to see if I can.</p><br><p>I like understanding how things work, breaking them down, and occasionally making things more complicated than they need to be.</p> <h2>Current interests</h2> <ul> <li>Web Development</li> <li>Programming and problem-solving</li> <li>Exploring new technologies</li> <li>Building interactive projects</li><li>c#</li> </ul> <h2>Tech Stack</h2> <ul> <li>HTML</li> <li>CSS</li> <li>JavaScript</li> <li>Python</li> <li>MySQL</li> <li>Luau (for roblox)</li> <li>Bootstrap</li> </ul> <h2>A few things about me</h2> <ul> <li> I enjoy turning random ideas into working projects.</li> <li>I like experimenting with UI and interactions.</li> <li>I'm always learning something new.</li> <li> This portfolio itself is one of my experiments!</li> </ul> <h2>Contact</h2> <p>Feel free to reach out through the Mail app on this desktop.</p> </div><div>This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress.Made by me 75%,made by AI 25% :)</div>"
+    },
+    {
+      "name": "Recycle Bin",
+      "type": "folder",
+      "icon": "assets/icons/bin.jpg",
+      "children": []
+    }
+  ],
+  "about": [
+    {
+      "name": "Introduction.txt",
+      "type": "file",
+      "icon": "assets/icons/txtfile.jpg",
+      "content": "<div class='introduction'> <h2>😁introduction.txt</h2> <h3>🌟 HELLO, INTERNET STRANGER!</h3> <p> Welcome to my little corner of the internet. </p> <p> I'm a first-year B.Tech Computer Science student at Sricity Internation University, a curious mind, and someone who's been messing around with code for as long as I can remember. </p> <h3>👩‍💻 A LITTLE ABOUT ME</h3> <p> My interest in programming started pretty early. What began as curiosity about making things work eventually turned into something I genuinely enjoy doing. </p> <p> I like experimenting with ideas, solving problems, and figuring out how different pieces of technology fit together. There's something satisfying about taking a random idea and actually bringing it to life. </p> <h3> THINGS I ENJOY</h3> <ul> <li>Coding and building random projects</li> <li>Logical challenges and problem-solving</li> <li>Exploring new technologies</li> <li>Experimenting with web design and interactions</li> <li>Understanding how things work behind the scenes</li> </ul> <h3>⚙️ MY CURRENT TOOLKIT</h3> <p> HTML · CSS · JavaScript · Python · MySQL · Lua </p> <p> Still learning, still experimenting, and definitely still discovering new things to get obsessed with. </p> <h3>⚡ CURRENT STATUS</h3> <p> Learning new concepts, building projects, breaking things, fixing them, and occasionally wondering why a missing semicolon ruined my entire day. </p> <h3>✨ THE BIGGER PICTURE</h3> <p> I don't have everything figured out yet, and honestly, that's part of the fun. </p> <p> I want to keep getting better, build things worth sharing, and become the kind of developer who can turn an idea into reality. </p> <h3>😁 A FINAL NOTE</h3> <p> If you're wondering, this entire desktop-style portfolio is one of my experiments. </p> <p> Feel free to explore. You're already inside my computer anyway. </p> <hr> <p style='text-align: center;'> — END OF FILE — </p> </div>"
+    },
+    {
+      "name": "Education",
+      "type": "folder",
+      "icon": "assets/icons/file.jpg",
+      "children": [
+        {
+            "name":"Education.txt",
+            "type":"file",
+            "icon":"assets/icons/txtfile.jpg",
+            "content":"<div class='education'> <h2>🎓 education.txt</h2> <h3>✦ CURRENTLY STUDYING</h3> <p><strong>Degree:</strong> B.Tech in Computer Science and Engineering</p> <p><strong>Institution:</strong> Sricity International University</p> <p><strong>Status:</strong> First-year student</p> <h3>⌘ WHAT I'M LEARNING</h3> <ul> <li>Programming fundamentals</li> <li>Web development (HTML, CSS & JavaScript)</li> <li>Database management with MySQL</li> <li>Problem-solving and computational thinking</li> <li>Building projects and applying concepts practically</li> </ul> <h3>⚙ MY LEARNING APPROACH</h3> <p> I learn best by actually building things. Reading about a concept is one thing, but experimenting with it, making mistakes, and figuring out why something doesn't work is where things really start making sense. </p> <h3>✧ BEYOND THE CLASSROOM</h3> <p> I've always enjoyed exploring programming outside academics. From experimenting with Python to building interactive websites with HTML, CSS and JavaScript, I enjoy learning things at my own pace and turning ideas into projects. </p> <h3>⌁ WHAT'S NEXT?</h3> <p> Keep exploring different areas of computer science, strengthen my fundamentals, and work on projects that challenge me to think differently. </p> <hr> <p style='text-align: center;'> — END OF FILE — </p> </div>"
+        }
+      ]
+    },
+    {
+      "name": "Fun facts.txt",
+      "type": "file",
+      "icon": "assets/icons/txtfile.jpg",
+      "content": "I enjoy building games and exploring new technologies.<br>I started coding when I was 9 years old and have been into game development ever since!<br> I also love reading novels, playing chess, listening to music, dancing, solving puzzles and many more."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Portfolio",
+      "type": "folder",
+      "icon": "assets/icons/file.jpg",
+      "children":[
+        {
+            "name":"projects.txt",
+            "type":"file",
+            "icon":"assets/icons/txtfile.jpg",
+            "content":"hehe...loading"
+        },
+        {
+            "name":"Certificates",
+            "type":"folder",
+            "icon":"assets/icons/file.jpg",
+            "children":[
                 {
-                    "name": "pic",
-                    "type": "photo",
-                    "icon": "assets/icons/photo.jpg",
-                    "content":"assets/ref-image/image.png"
+                    "name":"read_me.txt",
+                    "type":"file",
+                    "icon":"assets/icons/txtfile.jpg",
+                    "content":"As i get certificates,they will be added here"
                 }
             ]
-        },
-        {
-            "name": "this portfolio.txt",
-            "type": "file",
-            "icon": "assets/icons/txtfile.jpg",
-            "content":"<div> <p>Hey! You found my portfolio.</p> <h2>About this user</h2> <p>I'm a first-year B.Tech CSE student who enjoys coding, experimenting with web development, and building things just to see if I can.</p><br><p>I like understanding how things work, breaking them down, and occasionally making things more complicated than they need to be.</p> <h2>Current interests</h2> <ul> <li>Web Development</li> <li>Programming and problem-solving</li> <li>Exploring new technologies</li> <li>Building interactive projects</li><li>c#</li> </ul> <h2>Tech Stack</h2> <ul> <li>HTML</li> <li>CSS</li> <li>JavaScript</li> <li>Python</li> <li>MySQL</li> <li>Luau (for roblox)</li> <li>Bootstrap</li> </ul> <h2>A few things about me</h2> <ul> <li> I enjoy turning random ideas into working projects.</li> <li>I like experimenting with UI and interactions.</li> <li>I'm always learning something new.</li> <li> This portfolio itself is one of my experiments!</li> </ul> <h2>Contact</h2> <p>Feel free to reach out through the Mail app on this desktop.</p> </div><div>This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress.Made by me 75%,made by AI 25% :)</div>"
-        },
-        {
-            "name": "Recycle Bin",
-            "type": "folder",
-            "icon": "assets/icons/bin.jpg",
-            "children": []
         }
-    ],
-    "about": [
-        {
-            "name": "Introduction.txt",
-            "type": "file",
-            "icon": "assets/icons/txtfile.jpg",
-            "content": "<div class='introduction'> <h2>😁introduction.txt</h2> <h3>🌟 HELLO, INTERNET STRANGER!</h3> <p> Welcome to my little corner of the internet. </p> <p> I'm a first-year B.Tech Computer Science student at Sricity Internation University, a curious mind, and someone who's been messing around with code for as long as I can remember. </p> <h3>👩‍💻 A LITTLE ABOUT ME</h3> <p> My interest in programming started pretty early. What began as curiosity about making things work eventually turned into something I genuinely enjoy doing. </p> <p> I like experimenting with ideas, solving problems, and figuring out how different pieces of technology fit together. There's something satisfying about taking a random idea and actually bringing it to life. </p> <h3> THINGS I ENJOY</h3> <ul> <li>Coding and building random projects</li> <li>Logical challenges and problem-solving</li> <li>Exploring new technologies</li> <li>Experimenting with web design and interactions</li> <li>Understanding how things work behind the scenes</li> </ul> <h3>⚙️ MY CURRENT TOOLKIT</h3> <p> HTML · CSS · JavaScript · Python · MySQL · Lua </p> <p> Still learning, still experimenting, and definitely still discovering new things to get obsessed with. </p> <h3>⚡ CURRENT STATUS</h3> <p> Learning new concepts, building projects, breaking things, fixing them, and occasionally wondering why a missing semicolon ruined my entire day. </p> <h3>✨ THE BIGGER PICTURE</h3> <p> I don't have everything figured out yet, and honestly, that's part of the fun. </p> <p> I want to keep getting better, build things worth sharing, and become the kind of developer who can turn an idea into reality. </p> <h3>😁 A FINAL NOTE</h3> <p> If you're wondering, this entire desktop-style portfolio is one of my experiments. </p> <p> Feel free to explore. You're already inside my computer anyway. </p> <hr> <p style='text-align: center;'> — END OF FILE — </p> </div>"
-        },
-        {
-            "name": "Education.txt",
-            "type": "file",
-            "icon": "assets/icons/txtfile.jpg",
-            "content": "I am a student studying in SIU STAI, exploring software development.<br> I'm from Hyderabad - Studied 10th in Cornerstone School and 12th in Impulse Junior College."
-        },
-        {
-            "name": "Fun facts.txt",
-            "type": "file",
-            "icon": "assets/icons/txtfile.jpg",
-            "content": "I enjoy building games and exploring new technologies.<br>I started coding when I was 9 years old and have been into game development ever since!<br> I also love reading novels, playing chess, listening to music, dancing, solving puzzles and many more."
-        }
-    ],
-    "projects": [
-        {
-            "name": "Portfolio",
-            "type": "folder",
-            "icon": "assets/icons/file.jpg"
-        },
-        {
-            "name": "Future Projects",
-            "type": "file",
-            "icon": "assets/icons/txtfile.jpg",
-            "content": "More projects are loading..."
-        }
-    ],
-    "contact": [
-        {
-            "name": "Email",
-            "type": "file",
-            "icon": "assets/icons/email.jpg",
-            "content": "<a href='mailto:adhiravinod0523@gmail.com'>adhiravinod0523@gmail.com</a>"
-        },
-        {
-            "name": "GitHub",
-            "type": "file",
-            "icon": "assets/icons/Github.jpg",
-            "content": "welll this is my official github<br><a href='https://github.com/Adhira-Vinod' target='_blank'>https://github.com/Adhira-Vinod</a><br>buttttttttt this project has been pushed tomy personal git which is<br><a href='https://github.com/Megamon256yt' target='_blank'>https://github.com/Megamon256yt</a>"
-                
-                    
-        },
-        {
-            "name": "LinkedIn",
-            "type": "file",
-            "icon": "assets/icons/linkedin.jpg",
-            "content": "<a href='https://linkedin.com/in/Adhira_Vinod' target='_blank'>https://linkedin.com/in/Adhira_Vinod</a>"
-        },
-        {
-            "name": "Instagram",
-            "type": "file",
-            "icon": "assets/icons/instagram.jpg",
-            "content": "<a href='https://instagram.com/megamon256yt' target='_blank'>https://instagram.com/megamon256yt</a>"
-        }
-    ]
+      ]
+    },
+    {
+      "name": "Future Projects",
+      "type": "file",
+      "icon": "assets/icons/txtfile.jpg",
+      "content": "More projects are loading..."
+    }
+  ],
+  "contact": [
+    {
+      "name": "Email",
+      "type": "file",
+      "icon": "assets/icons/email.jpg",
+      "content": "<a href='mailto:adhiravinod0523@gmail.com'>adhiravinod0523@gmail.com</a>"
+    },
+    {
+      "name": "GitHub",
+      "type": "file",
+      "icon": "assets/icons/Github.jpg",
+      "content": "welll this is my official github<br><a href='https://github.com/Adhira-Vinod' target='_blank'>https://github.com/Adhira-Vinod</a><br>buttttttttt this project has been pushed tomy personal git which is<br><a href='https://github.com/Megamon256yt' target='_blank'>https://github.com/Megamon256yt</a>"
+    },
+    {
+      "name": "LinkedIn",
+      "type": "file",
+      "icon": "assets/icons/linkedin.jpg",
+      "content": "<a href='https://linkedin.com/in/Adhira_Vinod' target='_blank'>https://linkedin.com/in/Adhira_Vinod</a>"
+    },
+    {
+      "name": "Instagram",
+      "type": "file",
+      "icon": "assets/icons/instagram.jpg",
+      "content": "<a href='https://instagram.com/megamon256yt' target='_blank'>https://instagram.com/megamon256yt</a>"
+    }
+  ]
 }
