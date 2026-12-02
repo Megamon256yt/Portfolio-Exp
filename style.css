@@ -137,26 +137,37 @@ body {
 }
 
 .file-viewer {
-    position: absolute;
-    top: 25%;
-    left: 30%;
-    width: 40%;
-    min-height: 450px;
-    background: #e5e5e5;
-    border: 2px solid black;
-    z-index: 999;
+  position: absolute;
+  top: 25%;
+  left: 30%;
+  width: 40%;
+  min-height: 450px;
+  background: #e5e5e5;
+  border: 2px solid black;
+  z-index: 999;
+
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .viewer-header {
-    display: flex;
-    justify-content: space-between;
-    padding: 10px;
-    background: #c0c0c0;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #c0c0c0;
 }
 
 .viewer-content {
-    padding: 20px;
-    font-size: 14px;
+  padding: 20px;
+  font-size: 10px;
+  line-height: 14px;
+
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  max-height: 600px;
 }
 #homePage.fsH,
 #aboutPage.fsA,
@@ -190,7 +201,7 @@ body {
 .buttonBar-h:active,
 .buttonBar-c:active,
 .buttonBar-p:active,
-.buttonBar-file {
+.buttonBar-file:active {
   cursor: grabbing;
 }
 
@@ -227,8 +238,7 @@ body {
 .container-h,
 .container-a,
 .container-c,
-.container-p
-{
+.container-p {
   display: flex;
   align-items: stretch;
   height: 100vh;
@@ -258,7 +268,6 @@ body {
   font-size: 9px;
   flex-wrap: wrap;
   align-content: start;
-
 }
 
 .closeBtn {
@@ -347,17 +356,15 @@ body {
   border-radius: 0.5rem;
 }
 
-
 .file-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100px;
-    max-height: 100px;
-    text-align: center;
-    cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  max-height: 100px;
+  text-align: center;
+  cursor: pointer;
 }
-
 
 .file-item p {
   width: 100%;
@@ -367,20 +374,34 @@ body {
   margin: 5px 0;
 }
 
-#numberOfIcon-h,#numberOfIcon-c,#numberOfIcon-a,#numberOfIcon-p{
-    width: 90%;
-    overflow-wrap:break-word;
-    margin:1px;
-    font-size:8px;
+#numberOfIcon-h,
+#numberOfIcon-c,
+#numberOfIcon-a,
+#numberOfIcon-p {
+  width: 90%;
+  overflow-wrap: break-word;
+  margin: 1px;
+  font-size: 8px;
 }
-
 
 .file-item:hover {
-    background-color: #c0c0c0;
-    border-color: 1px solid #808080;
+  background-color: #c0c0c0;
+  border-color: 1px solid #808080;
 }
 
+.viewer-content::-webkit-scrollbar {
+    width: 8px;
+}
 
+.viewer-content::-webkit-scrollbar-track {
+    background: #e5e5e5;
+}
 
+.viewer-content::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
 
-
+.viewer-content::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

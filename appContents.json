@@ -17,7 +17,7 @@
             "name": "this portfolio.txt",
             "type": "file",
             "icon": "assets/icons/txtfile.jpg",
-            "content":"This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress"
+            "content":"<div> <p>Hey! You found my portfolio.</p> <h2>About this user</h2> <p>I'm a first-year B.Tech CSE student who enjoys coding, experimenting with web development, and building things just to see if I can.</p><br><p>I like understanding how things work, breaking them down, and occasionally making things more complicated than they need to be.</p> <h2>Current interests</h2> <ul> <li>Web Development</li> <li>Programming and problem-solving</li> <li>Exploring new technologies</li> <li>Building interactive projects</li><li>c#</li> </ul> <h2>Tech Stack</h2> <ul> <li>HTML</li> <li>CSS</li> <li>JavaScript</li> <li>Python</li> <li>MySQL</li> <li>Luau (for roblox)</li> <li>Bootstrap</li> </ul> <h2>A few things about me</h2> <ul> <li> I enjoy turning random ideas into working projects.</li> <li>I like experimenting with UI and interactions.</li> <li>I'm always learning something new.</li> <li> This portfolio itself is one of my experiments!</li> </ul> <h2>Contact</h2> <p>Feel free to reach out through the Mail app on this desktop.</p> </div><div>This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress.Made by me 75%,made by AI 25% :)</div>"
         },
         {
             "name": "Recycle Bin",
@@ -31,7 +31,7 @@
             "name": "Introduction.txt",
             "type": "file",
             "icon": "assets/icons/txtfile.jpg",
-            "content": "Hey! I'm a developer in progress."
+            "content": "<div class='introduction'> <h2>😁introduction.txt</h2> <h3>🌟 HELLO, INTERNET STRANGER!</h3> <p> Welcome to my little corner of the internet. </p> <p> I'm a first-year B.Tech Computer Science student at Sricity Internation University, a curious mind, and someone who's been messing around with code for as long as I can remember. </p> <h3>👩‍💻 A LITTLE ABOUT ME</h3> <p> My interest in programming started pretty early. What began as curiosity about making things work eventually turned into something I genuinely enjoy doing. </p> <p> I like experimenting with ideas, solving problems, and figuring out how different pieces of technology fit together. There's something satisfying about taking a random idea and actually bringing it to life. </p> <h3> THINGS I ENJOY</h3> <ul> <li>Coding and building random projects</li> <li>Logical challenges and problem-solving</li> <li>Exploring new technologies</li> <li>Experimenting with web design and interactions</li> <li>Understanding how things work behind the scenes</li> </ul> <h3>⚙️ MY CURRENT TOOLKIT</h3> <p> HTML · CSS · JavaScript · Python · MySQL · Lua </p> <p> Still learning, still experimenting, and definitely still discovering new things to get obsessed with. </p> <h3>⚡ CURRENT STATUS</h3> <p> Learning new concepts, building projects, breaking things, fixing them, and occasionally wondering why a missing semicolon ruined my entire day. </p> <h3>✨ THE BIGGER PICTURE</h3> <p> I don't have everything figured out yet, and honestly, that's part of the fun. </p> <p> I want to keep getting better, build things worth sharing, and become the kind of developer who can turn an idea into reality. </p> <h3>😁 A FINAL NOTE</h3> <p> If you're wondering, this entire desktop-style portfolio is one of my experiments. </p> <p> Feel free to explore. You're already inside my computer anyway. </p> <hr> <p style='text-align: center;'> — END OF FILE — </p> </div>"
         },
         {
             "name": "Education.txt",
@@ -64,25 +64,27 @@
             "name": "Email",
             "type": "file",
             "icon": "assets/icons/email.jpg",
-            "content": "adhiravinod0523@gmail.com"
+            "content": "<a href='mailto:adhiravinod0523@gmail.com'>adhiravinod0523@gmail.com</a>"
         },
         {
             "name": "GitHub",
             "type": "file",
             "icon": "assets/icons/Github.jpg",
-            "content": "https://github.com/Adhira-Vinod"
+            "content": "welll this is my official github<br><a href='https://github.com/Adhira-Vinod' target='_blank'>https://github.com/Adhira-Vinod</a><br>buttttttttt this project has been pushed tomy personal git which is<br><a href='https://github.com/Megamon256yt' target='_blank'>https://github.com/Megamon256yt</a>"
+                
+                    
         },
         {
             "name": "LinkedIn",
             "type": "file",
             "icon": "assets/icons/linkedin.jpg",
-            "content": "https://linkedin.com/in/Adhira_Vinod"
+            "content": "<a href='https://linkedin.com/in/Adhira_Vinod' target='_blank'>https://linkedin.com/in/Adhira_Vinod</a>"
         },
         {
             "name": "Instagram",
             "type": "file",
             "icon": "assets/icons/instagram.jpg",
-            "content": "https://instagram.com/megamon256yt"
+            "content": "<a href='https://instagram.com/megamon256yt' target='_blank'>https://instagram.com/megamon256yt</a>"
         }
     ]
 }

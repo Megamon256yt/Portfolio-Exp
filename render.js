@@ -97,6 +97,8 @@ function openFile(file) {
   const viewer = document.createElement("div");
 
   viewer.classList.add("file-viewer");
+  globalZIndex++;
+  viewer.style.zIndex = globalZIndex;
 
   viewer.innerHTML = `
         <div class="buttonBar-file">
@@ -118,15 +120,22 @@ function openFile(file) {
   const titleBar = viewer.querySelector(".buttonBar-file");
   const closeBtn = viewer.querySelector(".viewer-close");
 
-  makeWindowDraggable(viewer, titleBar,"fsf");
+  makeWindowDraggable(viewer, titleBar, "fsf");
   closeBtn.addEventListener("click", () => {
     viewer.remove();
   });
   maximizeBtn.addEventListener("click", () => {
     viewer.classList.toggle("fsf");
-    if(viewer.classList.contains("fsf")){viewer.style.top=0
-    viewer.style.left=0}
+    if (viewer.classList.contains("fsf")) {
+      viewer.style.top = 0;
+      viewer.style.left = 0;
+    }
   });
+}
+
+function openPhoto(){
+  const gallery = document.createElement("div")
+  
 }
 
 function renderApp(appPage, appName, appCode) {
@@ -160,7 +169,6 @@ function renderApp(appPage, appName, appCode) {
   }
 }
 
-
 function makeWindowDraggable(windowElement, titleBar, maximizeClass) {
   let isDragging = false;
   let offsetX = 0;
@@ -174,11 +182,9 @@ function makeWindowDraggable(windowElement, titleBar, maximizeClass) {
       windowElement.classList.remove(maximizeClass);
 
       // Position the restored window around the cursor
-      windowElement.style.left =
-        `${event.clientX - windowElement.offsetWidth / 2}px`;
+      windowElement.style.left = `${event.clientX - windowElement.offsetWidth / 2}px`;
 
-      windowElement.style.top =
-        `${event.clientY - titleBar.offsetHeight / 2}px`;
+      windowElement.style.top = `${event.clientY - titleBar.offsetHeight / 2}px`;
     }
 
     isDragging = true;
@@ -197,11 +203,9 @@ function makeWindowDraggable(windowElement, titleBar, maximizeClass) {
   titleBar.addEventListener("pointermove", (event) => {
     if (!isDragging) return;
 
-    windowElement.style.left =
-      `${event.clientX - offsetX}px`;
+    windowElement.style.left = `${event.clientX - offsetX}px`;
 
-    windowElement.style.top =
-      `${event.clientY - offsetY}px`;
+    windowElement.style.top = `${event.clientY - offsetY}px`;
   });
 
   titleBar.addEventListener("pointerup", () => {
@@ -212,7 +216,6 @@ function makeWindowDraggable(windowElement, titleBar, maximizeClass) {
     isDragging = false;
   });
 }
-
 
 function appWorking(appCode, appName, appPage) {
   folderHistory[appPage] = [];
@@ -234,6 +237,8 @@ function appWorking(appCode, appName, appPage) {
   // const countDisplay = appWindow.querySelector(`#numberOfIcon-${appCode}`);
 
   appWindow.classList.add(`show${appCode.toUpperCase()}`);
+  globalZIndex++;
+  appWindow.style.zIndex = globalZIndex;
 
   closeBtn.addEventListener("click", () => {
     if (appWindow.classList.contains(`show${appCode.toUpperCase()}`)) {
@@ -258,8 +263,8 @@ function appWorking(appCode, appName, appPage) {
     appWindow.style.zIndex = globalZIndex;
   };
 
-  makeWindowDraggable(appWindow, titleBar,`fs${appCode.toUpperCase()}`);
-  
+  makeWindowDraggable(appWindow, titleBar, `fs${appCode.toUpperCase()}`);
+
   // const items = infoTab.querySelectorAll(".file-item");
   // countDisplay.innerHTML = `${items.length} items.Doubleclick to open`;
   updateItemCount(appPage, appCode);
