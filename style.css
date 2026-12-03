@@ -420,3 +420,241 @@ body {
     object-fit: contain;
     display: block;
 }
+
+
+@media (max-width: 900px) {
+
+  
+    .desktop-icons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: auto;
+        max-width: 100%;
+        gap: 12px;
+    }
+
+    .desktop-icon {
+        width: 75px;
+        text-align: center;
+    }
+
+    .desktop-icon img {
+        max-width: 55px;
+        max-height: 55px;
+        object-fit: contain;
+    }
+
+   
+    #homePage.showH,
+    #aboutPage.showA,
+    #contactPage.showC,
+    #projectsPage.showP {
+        width: 85vw;
+        height: 75vh;
+        left: 7.5vw;
+        top: 10vh;
+        box-sizing: border-box;
+    }
+
+  
+    .file-viewer {
+        width: 80vw;
+        height: 70vh;
+        min-height: 0;
+        left: 10vw;
+        top: 15vh;
+        box-sizing: border-box;
+    }
+
+    .viewer-content {
+        max-height: none;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+   
+    .desktop-icons {
+        display: grid;
+        grid-template-columns: repeat(2, 75px);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .desktop-icon {
+        width: 75px;
+    }
+
+    .desktop-icons p {
+        font-size: 9px;
+    }
+
+    #homePage.showH,
+    #aboutPage.showA,
+    #contactPage.showC,
+    #projectsPage.showP {
+        width: 96vw;
+        height: 85vh;
+        left: 2vw;
+        top: 5vh;
+        box-sizing: border-box;
+    }
+
+    .container-h,
+    .container-a,
+    .container-c,
+    .container-p {
+        flex-direction: column;
+        height: 100%;
+        min-height: 0;
+    }
+
+    .navBar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 8px;
+        box-sizing: border-box;
+        padding: 8px;
+        font-size: 8px;
+    }
+
+
+    .infoTab-h,
+    .infoTab-a,
+    .infoTab-c,
+    .infoTab-p {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+        gap: 12px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .file-item {
+        width: 75px;
+        max-height: none;
+    }
+
+    .file-item img {
+        max-width: 55px;
+        max-height: 55px;
+        object-fit: contain;
+    }
+
+    .file-item p {
+        font-size: 8px;
+    }
+
+   
+    .file-viewer {
+        width: 94vw;
+        height: 80vh;
+        min-height: 0;
+        left: 3vw;
+        top: 10vh;
+        box-sizing: border-box;
+    }
+
+    .viewer-content {
+        padding: 12px;
+        font-size: 9px;
+        line-height: 14px;
+        max-height: none;
+    }
+
+  
+    .taskbar {
+        align-items: center;
+        min-height: 48px;
+        max-height: 60px;
+        gap: 4px;
+        box-sizing: border-box;
+    }
+
+    #startBtn {
+        padding: 2px;
+        flex-shrink: 0;
+    }
+
+    #startBtn img {
+        width: 35px;
+        height: 35px;
+        object-fit: contain;
+    }
+
+    .showInTaskBar {
+        flex: 1;
+        min-width: 0;
+        gap: 4px;
+        overflow-x: auto;
+    }
+
+    #homeButton,
+    #aboutButton,
+    #contactButton,
+    #projectsButton {
+        font-size: 8px;
+        flex-shrink: 0;
+    }
+
+    #sideInfo {
+        flex-shrink: 0;
+        padding: 3px;
+    }
+
+    .timeShow {
+        font-size: 7px;
+    }
+
+    /* Lock screen */
+    #avatar img {
+        width: 90px;
+    }
+
+    #welcomeText {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    #signInBtn {
+        font-size: 9px;
+    }
+}
+@media (max-width: 380px) {
+
+    .showInTaskBar {
+        gap: 2px;
+    }
+
+    #homeButton,
+    #aboutButton,
+    #contactButton,
+    #projectsButton {
+        font-size: 7px;
+    }
+
+    .timeShow {
+        font-size: 6px;
+    }
+
+    .navBar {
+        gap: 5px;
+    }
+
+    .file-item {
+        width: 65px;
+    }
+}
