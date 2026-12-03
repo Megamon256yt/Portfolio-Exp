@@ -34,20 +34,77 @@ function renderItems(apps, appCode, appPage, appName) {
         openFolder(app, appPage, appCode, appName);
       } else if (app.type === "file") {
         openFile(app);
+      } else if (app.type === "photo") {
+        openPhoto(app);
       }
     });
   });
 }
+function openPhoto(file) {
 
+  const gallery = document.createElement("div");
+
+  gallery.classList.add("file-viewer");
+  globalZIndex++;
+  gallery.style.zIndex = globalZIndex;
+
+  gallery.innerHTML = `
+    <div class='buttonBar-file'>
+      <div>
+        <button class='maximizeBtn'>.</button>
+        <button class='closeBtn viewer-close'>.</button>
+      </div>
+      <span>${file.name}</span>
+    </div>
+
+    <div class='viewer-content photo-content'>
+      <img src=${file.content} alt=${file.name}>
+    </div>
+  `;
+
+  document.body.appendChild(gallery);
+
+  const maximizeBtn = gallery.querySelector('.maximizeBtn');
+  const titleBar = gallery.querySelector('.buttonBar-file');
+  const closeBtn = gallery.querySelector('.viewer-close');
+  const photo = gallery.querySelector('img');
+
+  photo.addEventListener('error', () => {
+    console.error("Could not load image:", file.content);
+    photo.alt = "Image could not be loaded";
+  });
+
+  makeWindowDraggable(gallery, titleBar, "fsf");
+
+  closeBtn.addEventListener('click', () => {
+    gallery.remove();
+  });
+
+  maximizeBtn.addEventListener('click', () => {
+    gallery.classList.toggle("fsf");
+
+    if (gallery.classList.contains("fsf")) {
+      gallery.style.top = 0;
+      gallery.style.left = 0;
+    }
+  });
+}
 function openFolder(folder, appPage, appCode, appName) {
   folderHistory[appPage].push(folder);
   renderItems(folder.children, appCode, appPage, appName);
   updateAddress(appPage);
   const appWindow = document.getElementById(`${appPage}Page`);
   const navBar = appWindow.querySelector(".navBar");
+  let icon =
+    folderHistory[appPage].length === 0
+      ? `assets/icons/${appPage}.jpg`
+      : folderHistory[appPage][folderHistory[appPage].length - 1].name ===
+          "Recycle Bin"
+        ? "assets/icons/bin.jpg"
+        : "assets/icons/file.jpg";
 
   navBar.innerHTML = `
-    <img src="assets/icons/file.jpg" height="64px" width="64px">
+    <img src=${icon} height="64px" width="64px">
                 <div id="numberOfIcon-${appCode}"></div>`;
   updateItemCount(appPage, appCode);
 }
@@ -81,6 +138,22 @@ function goBack(appPage, appCode, appName) {
   renderItems(currentItems, appCode, appPage, appName);
 
   updateAddress(appPage);
+
+  const appWindow = document.getElementById(`${appPage}Page`);
+  const navBar = appWindow.querySelector(".navBar");
+
+  let icon =
+    history.length === 0
+      ? `assets/icons/${appPage}.jpg`
+      : history[history.length - 1].name === "Recycle Bin"
+        ? "assets/icons/bin.jpg"
+        : "assets/icons/file.jpg";
+
+  navBar.innerHTML = `
+    <img src='${icon}' height='64px' width='64px'>
+    <div id='numberOfIcon-${appCode}'></div>
+  `;
+
   updateItemCount(appPage, appCode);
 }
 function updateItemCount(appPage, appCode) {
@@ -131,11 +204,6 @@ function openFile(file) {
       viewer.style.left = 0;
     }
   });
-}
-
-function openPhoto(){
-  const gallery = document.createElement("div")
-  
 }
 
 function renderApp(appPage, appName, appCode) {

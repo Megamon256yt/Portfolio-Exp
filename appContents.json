@@ -6,10 +6,10 @@
       "icon": "assets/icons/file.jpg",
       "children": [
         {
-          "name": "pic",
+          "name": "demo pic",
           "type": "photo",
           "icon": "assets/icons/photo.jpg",
-          "content": "assets/ref-image/image.png"
+          "content":"assets/ref-imgs/image.png"
         }
       ]
     },
@@ -17,7 +17,7 @@
       "name": "this portfolio.txt",
       "type": "file",
       "icon": "assets/icons/txtfile.jpg",
-      "content": "<div> <p>Hey! You found my portfolio.</p> <h2>About this user</h2> <p>I'm a first-year B.Tech CSE student who enjoys coding, experimenting with web development, and building things just to see if I can.</p><br><p>I like understanding how things work, breaking them down, and occasionally making things more complicated than they need to be.</p> <h2>Current interests</h2> <ul> <li>Web Development</li> <li>Programming and problem-solving</li> <li>Exploring new technologies</li> <li>Building interactive projects</li><li>c#</li> </ul> <h2>Tech Stack</h2> <ul> <li>HTML</li> <li>CSS</li> <li>JavaScript</li> <li>Python</li> <li>MySQL</li> <li>Luau (for roblox)</li> <li>Bootstrap</li> </ul> <h2>A few things about me</h2> <ul> <li> I enjoy turning random ideas into working projects.</li> <li>I like experimenting with UI and interactions.</li> <li>I'm always learning something new.</li> <li> This portfolio itself is one of my experiments!</li> </ul> <h2>Contact</h2> <p>Feel free to reach out through the Mail app on this desktop.</p> </div><div>This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress.Made by me 75%,made by AI 25% :)</div>"
+      "content": "<div> <p>Hey! You found my portfolio.</p> <h2>About this user</h2> <p>I'm a first-year B.Tech CSE student who enjoys coding, experimenting with web development, and building things just to see if I can.</p><br><p>I like understanding how things work, breaking them down, and occasionally making things more complicated than they need to be.</p> <h2>Current interests</h2> <ul> <li>Web Development</li> <li>Programming and problem-solving</li> <li>Exploring new technologies</li> <li>Building interactive projects</li></ul> <h2>Tech Stack Used In This Project</h2> <ul> <li>HTML</li> <li>CSS</li> <li>JavaScript</li></ul> <h2>A few things about me</h2> <ul> <li> I enjoy turning random ideas into working projects.</li> <li>I like experimenting with UI and interactions.</li> <li>I'm always learning something new.</li> <li> This portfolio itself is one of my experiments!</li> </ul> <h2>Contact</h2> <p>Feel free to reach out through the Mail app on this desktop.</p> </div><div>This portfolio was created taking ishantp.com as its inspiration.This is still a work in progress.Made by me 75%,made by AI 25% :)</div>"
     },
     {
       "name": "Recycle Bin",
@@ -84,7 +84,7 @@
       "name": "Future Projects",
       "type": "file",
       "icon": "assets/icons/txtfile.jpg",
-      "content": "More projects are loading..."
+      "content": "<div class='future-projects'> <h2>🚀 futureprojects.txt</h2> <h3>✦ IDEAS IN THE PIPELINE</h3> <p> A collection of things I'd love to build, experiment with, or hopefully bring to life someday. </p> <h3>⌘ 01. PERSONAL PRODUCTIVITY DASHBOARD</h3> <p> A custom dashboard that brings together tasks, notes, reminders, and useful tools in one place. </p> <p><strong>Status:</strong> 💭 Idea stage</p> <h3>🖥️ 02. A MORE ADVANCED DESKTOP ENVIRONMENT</h3> <p> Take my current OS-style portfolio further by adding features like a functional file explorer, settings panel, custom themes, draggable widgets, and more interactive apps. </p> <p><strong>Status:</strong> ⚙️ In progress (eventually!)</p> <h3>✧ 03. INTERACTIVE WEB EXPERIENCES</h3> <p> Experiment with creative websites that go beyond the usual layouts. More animations, unusual interactions, interesting interfaces, and little details that make browsing fun. </p> <p><strong>Status:</strong> 💭 Exploring ideas</p> <h3>⌁ 04. A PROJECT BUILT AROUND AI</h3> <p> Explore AI-powered applications and figure out how intelligent features can be integrated into practical tools and everyday workflows. </p> <p><strong>Status:</strong> 🔍 Research phase</p> <h3>♡ 05. SOMETHING COMPLETELY RANDOM</h3> <p> Not every project needs a purpose. I'd also love to build something purely because the idea sounds cool. No expectations, just experimentation. </p> <p><strong>Status:</strong> 💡 Waiting for inspiration</p> <hr> <h3>📌 THE PLAN</h3> <p> Learn more, experiment more, and turn as many of these ideas as possible into actual working projects. </p> <p> This list is a work in progress. Ideas may change, disappear, or randomly become something entirely different. </p> <p style='text-align: center;'> — MORE PROJECTS LOADING... — </p> </div>"
     }
   ],
   "contact": [
